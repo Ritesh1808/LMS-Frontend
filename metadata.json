@@ -1,0 +1,6 @@
+{
+  "name": "CDAC Learning Management System",
+  "description": "Centralized Learning Management System (LMS) portal for CDAC with role-based Admin, Faculty, and Student workspaces, course curriculum builder, interactive learning player, assignments, quizzes, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
